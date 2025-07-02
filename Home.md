@@ -26,3 +26,23 @@ The system enables customers to purchase technology products online and allows a
 - **Online-first Strategy**: Prioritize the digital platform over physical outlets.  
 - **Omnichannel Integration**: (Optional) Connect online store with offline inventory and logistics for seamless operations.  
 
+## 1.5 Risk Definition  
+
+### 1.5.1 Payment Fraud  
+- Risk of stolen credit cards or chargebacks harming sellers or platform reputation.
+
+### 1.5.2 Delivery Issues  
+- Risks related to delayed or lost shipments impacting customer satisfaction.
+
+### 1.5.3 High Cart Abandonment  
+- Many users may add products to carts but leave without completing purchases.
+
+### 1.5.4 Product Return Conflicts  
+- Disputes related to returns, refunds, and warranty claims.
+
+### 1.5.5 System Downtime  
+- If the platform becomes unavailable, it could result in revenue loss.
+
+### 1.5.6 Data Breach  
+- Security vulnerabilities can leak sensitive customer and payment data.
+
