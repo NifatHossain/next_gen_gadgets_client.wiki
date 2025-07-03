@@ -161,8 +161,33 @@ Website staff responsible for managing content, inventory, and user interactions
 
 # Chapter 3: Requirements 
 ## 3.1 Functional Requirements 
+## 3.1.1  User Registration
+As a new user, I want to register on the website with my email, password, and optional personal information, so that I can access personalized features like saving PC component preferences, viewing order history, and receiving tailored recommendations.
 
-## 3.1.1 Searching Product
+### Success  
+- After completing the registration form with a valid email, password (at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character), and optional fields like name, I submitted the form successfully.  
+- After successfully submitting the user registration form, the user receives a verification code by email.  
+- Upon using the verification code, my account is activated, and I am redirected to the login page.  
+- Alternatively, I can register using my Google or Facebook account, and I am redirected to the login page.
+
+## Failure  
+- If I enter an invalid email format or an email already in use, the system displays an error message (e.g., "Invalid email format" or "Email already registered") and prompts me to correct the input.  
+- If my password does not meet the requirements, the system displays a specific error (e.g., "Password must include at least one uppercase letter, one number, and one special character") and keeps me on the registration page.
+
+
+## 3.1.2 User Login 
+As a registered user, I want to log in to the website with my email and password or social media account, so that I can access my account and use personalized features like browsing saved components, placing orders, or managing my wishlist.
+
+## Success
+- After entering my correct email and password in the login form and submitting it, I am authenticated and redirected to my personalized dashboard or the homepage.  
+- If I previously registered with a Google or Facebook account, I can log in using those credentials and be redirected to my personalized dashboard or the homepage.  
+- If I use the “Forgot Password” link, I receive a password reset email with a secure link, allowing me to reset my password and log in successfully.
+
+## Failure 
+- If I enter incorrect credentials, the system displays an error message (e.g., "Invalid email or password") and allows me to try again.  
+- If I attempt to log in with a social media account not linked to my profile, the system displays an error (e.g., "No account associated with this Google/Facebook account") and prompts me to register or use different credentials.
+
+## 3.1.3 Searching Product
 
 The user wants to search for items that the user needs. There are some categories of the products users can directly purchase. Using keywords of the products, the user can search for a product. The keyword is about names of the product or description of the product. The keywords that the user searched for previously should be saved in the history. Searching for word suggestions should be visible when the user wants to search. After writing some of the keywords, all the related products should be shown. The system shall provide auto-suggestions based on popular search queries.
 
@@ -175,7 +200,7 @@ The user wants to search for items that the user needs. There are some categorie
 2. If the product is not available or the user enters an entirely wrong keyword, the user will see a "No results found" message. If the connection is lost, the user will get a message that the connection is lost.
 
 
-## 3.1.2 Filtering Product
+## 3.1.4 Filtering Product
 
 As a user, after searching for a product, the user wants to see the related products. After selecting this product, users want to see the category of this product, stock of the product, brand of the product, price of the product, "Add to cart" will be visible, quantity will be visible, and ratings of this product will be visible.
 
@@ -186,6 +211,34 @@ As a user, after searching for a product, the user wants to see the related prod
 ### Failure
 1. If there is no product that the user wants, then a message will be shown: "Results not found". If keywords are wrongly typed, the same message will display, and then the system will show the complete product list.  
 2. If no offer exists, the user will see the message that there are no offers or discounts. Also, when a user wants to pay for the selected product online but is not logged in, the system will redirect to the registration or login page.
+
+## 3.1.5 Add to Cart
+As a registered user, I want to add selected computer hardware components to my cart so that I can review and purchase them later at my convenience.
+
+### Success  
+- When the user clicks "Add to Cart" on any product, it is successfully added to the user's cart.  
+- A confirmation message like "Product added to cart" is displayed.  
+- The cart icon updates to show the total number of items added.  
+- The user can view, update quantities, or remove products from the cart at any time before checkout.  
+
+### Failure 
+- If the user is not logged in, the system redirects them to the login page with a prompt to log in first.  
+- If the product is out of stock, the system shows a "Product not available" message, and it cannot be added to the cart.  
+
+
+## 3.1.6 Buy Now  
+As a registered user, I want to use the "Buy Now" option to directly purchase a product without adding it to the cart so that I can quickly complete the checkout process.
+
+### Success  
+- When the user clicks "Buy Now" on a product, they are taken directly to the checkout page for that specific product.  
+- The checkout process allows the user to confirm shipping details and payment method.  
+- After successful payment, an order confirmation page is displayed.  
+- The user receives a confirmation email with the order details.  
+
+### Failure 
+- If the user is not logged in, the system redirects them to the login page with a message prompting login to proceed with purchase.  
+- If the product is out of stock, the system displays "Product not available" and disables the "Buy Now" button.  
+
 
 ## 3.1.3 Add New Product  
 As an admin, I want to add new products according to category, including image of the product, product description, specification, price, warranty etc.
