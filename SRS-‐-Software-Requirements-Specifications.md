@@ -261,7 +261,7 @@ As a user or visitor, I want to see the footer at the bottom of every page so I 
 - If social links fail, a tooltip shows: **“Link unavailable at the moment.”**
 - If contact info fails, the section displays: **“Contact information currently unavailable.”**
 - If the footer is missing on any page, it's logged as a UI error for fix.
-## 3.1.1  User Registration
+## 3.1.4  User Registration
 As a new user, I want to register on the website with my email, password, and optional personal information, so that I can access personalized features like saving PC component preferences, viewing order history, and receiving tailored recommendations.
 
 **Success**  
@@ -275,7 +275,7 @@ As a new user, I want to register on the website with my email, password, and op
 - If my password does not meet the requirements, the system displays a specific error (e.g., "Password must include at least one uppercase letter, one number, and one special character") and keeps me on the registration page.
 
 
-## 3.1.2 User Login 
+## 3.1.5 User Login 
 As a registered user, I want to log in to the website with my email and password or social media account, so that I can access my account and use personalized features like browsing saved components, placing orders, or managing my wishlist.
 
 **Success**
@@ -287,7 +287,7 @@ As a registered user, I want to log in to the website with my email and password
 - If I enter incorrect credentials, the system displays an error message (e.g., "Invalid email or password") and allows me to try again.  
 - If I attempt to log in with a social media account not linked to my profile, the system displays an error (e.g., "No account associated with this Google/Facebook account") and prompts me to register or use different credentials.
 
-## 3.1.3 Searching Product
+## 3.1.6 Searching Product
 
 The user wants to search for items that the user needs. There are some categories of the products users can directly purchase. Using keywords of the products, the user can search for a product. The keyword is about names of the product or description of the product. The keywords that the user searched for previously should be saved in the history. Searching for word suggestions should be visible when the user wants to search. After writing some of the keywords, all the related products should be shown. The system shall provide auto-suggestions based on popular search queries.
 
@@ -300,7 +300,7 @@ The user wants to search for items that the user needs. There are some categorie
 - If the product is not available or the user enters an entirely wrong keyword, the user will see a "No results found" message. If the connection is lost, the user will get a message that the connection is lost.
 
 
-## 3.1.4 Filtering Product
+## 3.1.7 Filtering Product
 
 As a user, after searching for a product, the user wants to see the related products. After selecting this product, users want to see the category of this product, stock of the product, brand of the product, price of the product, "Add to cart" will be visible, quantity will be visible, and ratings of this product will be visible.
 
@@ -312,7 +312,7 @@ As a user, after searching for a product, the user wants to see the related prod
 - If there is no product that the user wants, then a message will be shown: "Results not found". If keywords are wrongly typed, the same message will display, and then the system will show the complete product list.  
 - If no offer exists, the user will see the message that there are no offers or discounts. Also, when a user wants to pay for the selected product online but is not logged in, the system will redirect to the registration or login page.
 
-## 3.1.5 Add to Cart
+## 3.1.8 Add to Cart
 As a registered user, I want to add selected computer hardware components to my cart so that I can review and purchase them later at my convenience.
 
 **Success**  
@@ -326,7 +326,7 @@ As a registered user, I want to add selected computer hardware components to my 
 - If the product is out of stock, the system shows a "Product not available" message, and it cannot be added to the cart.  
 
 
-## 3.1.6 Buy Now  
+## 3.1.9 Buy Now  
 As a registered user, I want to use the "Buy Now" option to directly purchase a product without adding it to the cart so that I can quickly complete the checkout process.
 
 **Success**  
@@ -340,7 +340,7 @@ As a registered user, I want to use the "Buy Now" option to directly purchase a 
 - If the product is out of stock, the system displays "Product not available" and disables the "Buy Now" button.  
 
 
-## 3.1.3 Add New Product  
+## 3.1.10 Add New Product  
 As an admin, I want to add new products according to category, including image of the product, product description, specification, price, warranty etc.
 
 ### Success:  
@@ -352,7 +352,7 @@ As an admin, I want to add new products according to category, including image o
 - Error message “Something went wrong, try again” will be shown.  
 
 
-## 3.1.4 Update Existing Product  
+## 3.1.11 Update Existing Product  
 
 As an admin, I want to update existing products. All field of the product should be upgradeable, each field should show previously stored data before updating.
 
@@ -365,7 +365,7 @@ As an admin, I want to update existing products. All field of the product should
 - Error message “Something went wrong, try again” will be shown.  
 
 
-## 3.1.5 Delete Existing Product  
+## 3.1.12 Delete Existing Product  
 
 As an admin, I want to delete previously added products as required. A confirmation message should be shown before deleting.
 
