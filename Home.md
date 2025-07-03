@@ -45,3 +45,45 @@ The system enables customers to purchase technology products online and allows a
 ### 1.5.6 Data Breach  
 - Security vulnerabilities can leak sensitive customer and payment data.
 
+# Chapter 2: Overall Description
+
+## 2.1 User Classes and Characteristics
+
+### 2.1.1 User Class: Customers
+**Description**:  
+Individuals or businesses seeking to purchase computer hardware components, such as CPUs, GPUs, motherboards, RAM, storage devices, and peripherals.
+
+**Characteristics**:  
+- Include tech enthusiasts, gamers, IT professionals, and system builders.  
+- Vary in technical knowledge, from beginners needing guidance to advanced users seeking specific components.  
+- Access the website to browse, compare, and purchase PC components.  
+- Require intuitive navigation, detailed product specifications, and comparison tools to make informed decisions.
+
+### 2.1.2 User Class: Registered Users
+**Description**:  
+Customers who create an account on the website to access enhanced features.
+
+**Characteristics**:  
+- Typically frequent shoppers or users seeking personalized features like wishlists, order tracking, or tailored recommendations.  
+- Have access to order history, saved PC configurations, and wishlists for future purchases.  
+- May provide reviews and ratings for products to assist other users.  
+- Expect secure account management and personalized recommendations based on their browsing and purchase history.
+
+### 2.1.3 User Class: Administrators
+**Description**:  
+Website staff responsible for managing content, inventory, and user interactions.
+
+**Characteristics**:  
+- Include inventory managers, customer support representatives, and site moderators.  
+- Require access to an admin dashboard to manage product listings, process orders, and handle user inquiries.  
+- Need tools to update inventory, monitor stock levels, respond to customer queries, and analyze site performance.  
+- Possess technical expertise to manage the MEN backend and ensure system reliability.
+
+## 2.2 User Needs
+
+### 2.2.1 Customer Users
+- Access to a comprehensive catalog of computer hardware components, including CPUs, GPUs, RAM, storage, power supplies, and peripherals.  
+- Detailed product descriptions, technical specifications, high-quality images, and compatibility information.  
+- Ability to compare components based on price, performance, brand, and user reviews.  
+- Search functionality with filters (e.g., price range, component type, brand) to locate specific products quickly.  
+- Responsive design for seamless access on desktop, tablet, and mobile devices.
