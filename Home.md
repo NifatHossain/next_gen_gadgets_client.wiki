@@ -1,4 +1,4 @@
-# SRS ‐ Software Requirements Specifications
+
 # Chapter 1: Introduction  
 
 ## 1.4: Product Scope 
