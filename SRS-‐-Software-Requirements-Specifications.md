@@ -88,9 +88,78 @@ Website staff responsible for managing content, inventory, and user interactions
 - Search functionality with filters (e.g., price range, component type, brand) to locate specific products quickly.  
 - Responsive design for seamless access on desktop, tablet, and mobile devices.
 
+## 2.3 Operating Environment
+
+### 2.3.1 Hardware Platform
+- **Desktops**: Intel Core i5 processor or equivalent, 8GB RAM, 256GB SSD or higher.  
+- **Laptops**: Intel Core i3 processor or equivalent, 4GB RAM, 128GB SSD or higher.  
+- **Mobile Devices**: iOS devices (iPhone 8 and above), Android devices (running Android 9.0 and above).
+
+### 2.3.2 Operating System and Versions
+- **Windows**: Windows 10 (64-bit), Windows 11 (64-bit).  
+- **macOS**: macOS Big Sur (11.0) and above.  
+- **Linux**: Ubuntu 20.04 LTS and above, Fedora 34 and above.  
+- **Mobile**: iOS 14 and above, Android 9.0 and above.
+
+### 2.3.3 Software Components and Applications
+- **Web Browsers**: Google Chrome (latest stable version), Mozilla Firefox (latest stable version), Microsoft Edge (latest stable version), Safari (latest stable version).  
+- **Frontend Framework**: Next.js (version 14 or higher) for server-side rendering and static site generation.  
+- **Backend Stack**: Node.js (version 18 or higher), Express.js, MongoDB (version 5.0 or higher).
+
+### 2.3.4 Database Compatibility
+- **MongoDB**: Version 5.0 or higher
+
+### 2.3.5 Interoperability
+- Utilizes RESTful APIs with JSON data interchange for communication between Next.js frontend and MEN backend.  
+- Supports integration with third-party services, such as payment gateways (e.g., Stripe, PayPal) and social media login APIs (e.g., Google OAuth, Facebook OAuth).  
+- Compatible with external APIs for real-time inventory updates or shipping tracking.
+
+### 2.3.6 Network Requirements
+- Requires a stable internet connection with a minimum bandwidth of 5 Mbps for smooth browsing and transactions.  
+- Supports both wired (Ethernet) and wireless (Wi-Fi) network connections.
+
+### 2.3.7 Security Considerations
+- Employs TLS encryption (SSL certificates) for secure data transmission between client and server.  
+- Compatible with industry-standard firewalls and security software to protect against unauthorized access.  
+- Uses secure JWT-based authentication for user sessions and bcrypt for password hashing.
+
+## 2.4 Constraints
+
+### 2.4.1 Technical Constraints
+- Must use Next.js for the frontend and MEN stack for the backend to ensure consistency with the project’s technology stack.  
+- Requires secure payment processing integration with trusted third-party providers (e.g., Stripe, PayPal).  
+- Must be scalable to handle increasing user traffic and product listings as the platform grows.
+
+### 2.4.2 Time Constraints
+- Development phases must align with set milestones for implementing core features (e.g., registration, login, product catalog) and testing.  
+- Launch deadlines may be influenced by market competition and seasonal demand for PC components.
+
+### 2.4.3 Budget Constraints
+- Resource allocation for development, cloud hosting (e.g., Vercel for Next.js, AWS for backend), and third-party service integrations.  
+- Budget considerations for marketing efforts to attract tech enthusiasts and system builders.
+
+### 2.4.4 Regulatory and Compliance Constraints
+- Must comply with data protection regulations (e.g., GDPR, CCPA) for handling user information and payment details.  
+- Ensure compliance with e-commerce regulations regarding product descriptions, pricing transparency, and return policies.
+
+### 2.4.5 Resource Constraints
+- Availability of skilled developers proficient in Next.js, Node.js, Express.js, and MongoDB.  
+- Limited resources for extensive third-party integrations may prioritize essential services (e.g., payment and authentication).
+
+## 2.5 Assumptions
+
+- Users (Customers, Registered Users) will actively engage with the platform by browsing products, creating accounts, and completing purchases.  
+- Users have basic familiarity with e-commerce platforms for navigation, searching, and transaction processes.  
+- Administrators possess the technical skills to manage the backend systems and handle customer support tasks.  
+- All intended users (developers, testers, stakeholders) have access to the SRS and can understand its content.  
+- The SRS accurately addresses the needs and expectations of customers, registered users, administrators, and stakeholders.  
+- Effective collaboration among developers, testers, and stakeholders ensures a shared understanding of the SRS.  
+- Users have consistent and reliable internet connectivity for seamless interaction with the website.  
+- Third-party services (e.g., payment gateways, social login APIs) remain available and reliable during operation.
 
 
-# 3 Requirements 
+
+# Chapter 3: Requirements 
 ## 3.1 Functional Requirements 
 
 ## 3.1.1 Searching Product
