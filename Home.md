@@ -88,35 +88,68 @@ Website staff responsible for managing content, inventory, and user interactions
 - Search functionality with filters (e.g., price range, component type, brand) to locate specific products quickly.  
 - Responsive design for seamless access on desktop, tablet, and mobile devices.
 
+## 3.1 Functional Requirements 
+
+## Add New Product  
+As an admin, I want to add new products according to category, including image of the product, product description, specification, price, warranty etc.
+
+### Success:  
+- Admin will be shown an alert of “product added successfully”.  
+- New product will be added into database.  
+- Admin will be redirected to the add product page.  
+
+### Failure:  
+- Error message “Something went wrong, try again” will be shown.  
+
+
+## Update Existing Product  
+
+As an admin, I want to update existing products. All field of the product should be upgradeable, each field should show previously stored data before updating.
+
+### Success:  
+- Admin will be shown an alert of “product updated successfully”.  
+- Product will be updated into database.  
+- Admin will be redirected to the previous page.  
+
+### Failure:  
+- Error message “Something went wrong, try again” will be shown.  
+
+
+## Delete Existing Product  
+
+As an admin, I want to delete previously added products as required. A confirmation message should be shown before deleting.
+
+### Success:  
+- Admin will be shown an alert of “product was removed”.  
+- Product will be deleted from database.  
+
+### Failure:  
+- Error message “Something went wrong, try again” will be shown.  
+
+
 ## 3.2 Non-Functional Requirements  
----
 
 ### 3.2.1 Performance Requirements  
----
 
 - **Response Time**: The system should respond to user interactions within 2 seconds under normal load to ensure a smooth user experience.  
 - **Scalability**: The system must handle at least a 20% increase in concurrent users during peak periods without a noticeable drop in performance.
 
 ### 3.2.2 Safety Requirements  
----
 
 - **User Data Protection**: The system must apply strong data protection measures to ensure confidentiality and integrity, preventing unauthorized access or breaches.  
 <!-- - **Transaction Integrity**: The system should be able to recover and preserve ongoing transactions in the event of a system failure or disruption. -->
 
 ### 3.2.3 Security Requirements  
----
 
 - **User Authentication**: Secure authentication is required to protect user accounts.  
 <!-- - **Data Encryption**: All sensitive data (e.g., personal and financial) must be encrypted both during transmission and in storage. -->
 
 ### 3.2.4 Software Quality Attributes  
----
 
 - **Usability**: The system should have a user-friendly interface, achieving at least a 90% user satisfaction score in surveys.  
 - **Reliability**: The platform must maintain a minimum uptime of 99.99% to ensure consistent availability.
 
 ### 3.2.5 Business Rules  
----
 
 - **Purchase Eligibility**: Only users who are registered can order products.  
 - **Return Process**: All returns must follow a standardized workflow involving admin approval and confirmation to ensure accountability and consistency.
