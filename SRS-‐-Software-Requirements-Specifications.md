@@ -160,17 +160,17 @@ Website staff responsible for managing content, inventory, and user interactions
 
 
 # Chapter 3: Requirements 
-## 3.1 Functional Requirements 
+## 3.1 Functional Requirements: 
 ## 3.1.1  User Registration
 As a new user, I want to register on the website with my email, password, and optional personal information, so that I can access personalized features like saving PC component preferences, viewing order history, and receiving tailored recommendations.
 
-### Success  
+**Success**  
 - After completing the registration form with a valid email, password (at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character), and optional fields like name, I submitted the form successfully.  
 - After successfully submitting the user registration form, the user receives a verification code by email.  
 - Upon using the verification code, my account is activated, and I am redirected to the login page.  
 - Alternatively, I can register using my Google or Facebook account, and I am redirected to the login page.
 
-## Failure  
+**Failure** 
 - If I enter an invalid email format or an email already in use, the system displays an error message (e.g., "Invalid email format" or "Email already registered") and prompts me to correct the input.  
 - If my password does not meet the requirements, the system displays a specific error (e.g., "Password must include at least one uppercase letter, one number, and one special character") and keeps me on the registration page.
 
@@ -178,12 +178,12 @@ As a new user, I want to register on the website with my email, password, and op
 ## 3.1.2 User Login 
 As a registered user, I want to log in to the website with my email and password or social media account, so that I can access my account and use personalized features like browsing saved components, placing orders, or managing my wishlist.
 
-## Success
+**Success**
 - After entering my correct email and password in the login form and submitting it, I am authenticated and redirected to my personalized dashboard or the homepage.  
 - If I previously registered with a Google or Facebook account, I can log in using those credentials and be redirected to my personalized dashboard or the homepage.  
 - If I use the “Forgot Password” link, I receive a password reset email with a secure link, allowing me to reset my password and log in successfully.
 
-## Failure 
+**Failure**
 - If I enter incorrect credentials, the system displays an error message (e.g., "Invalid email or password") and allows me to try again.  
 - If I attempt to log in with a social media account not linked to my profile, the system displays an error (e.g., "No account associated with this Google/Facebook account") and prompts me to register or use different credentials.
 
@@ -191,37 +191,37 @@ As a registered user, I want to log in to the website with my email and password
 
 The user wants to search for items that the user needs. There are some categories of the products users can directly purchase. Using keywords of the products, the user can search for a product. The keyword is about names of the product or description of the product. The keywords that the user searched for previously should be saved in the history. Searching for word suggestions should be visible when the user wants to search. After writing some of the keywords, all the related products should be shown. The system shall provide auto-suggestions based on popular search queries.
 
-### Success
-1. Users want to search for products by using keywords. When a user types some of the letters of related products, the user wants to see the list of related products. And suggestions will be visible.  
-2. Users want to be able to see auto-suggestions and also show the previously searched products. When users type some of the letters, then there will be product suggestions. Based on these product suggestions, users can select their desired products.
+**Success**
+- Users want to search for products by using keywords. When a user types some of the letters of related products, the user wants to see the list of related products. And suggestions will be visible.  
+- Users want to be able to see auto-suggestions and also show the previously searched products. When users type some of the letters, then there will be product suggestions. Based on these product suggestions, users can select their desired products.
 
-### Failure
-1. If the product does not match the keywords, the system shows "Invalid credentials" or "Data does not match", and also shows alternative keywords. Users want to see all the products when they enter any wrong keyword.  
-2. If the product is not available or the user enters an entirely wrong keyword, the user will see a "No results found" message. If the connection is lost, the user will get a message that the connection is lost.
+**Failure**
+- If the product does not match the keywords, the system shows "Invalid credentials" or "Data does not match", and also shows alternative keywords. Users want to see all the products when they enter any wrong keyword.  
+- If the product is not available or the user enters an entirely wrong keyword, the user will see a "No results found" message. If the connection is lost, the user will get a message that the connection is lost.
 
 
 ## 3.1.4 Filtering Product
 
 As a user, after searching for a product, the user wants to see the related products. After selecting this product, users want to see the category of this product, stock of the product, brand of the product, price of the product, "Add to cart" will be visible, quantity will be visible, and ratings of this product will be visible.
 
-### Success
-1. Users want to select a category and see the related products. Then users also want to see the products' brand names by selecting. After selecting a product category, the user wants to see the products that the user wants to see.  
-2. Users want to see all the prices of the products. Users want to see the offer price also. And also users want to see the maximum price and minimum price of the selected category of the product. All the related products' prices will be displayed in a list with pictures so users can identify their desired product.
+**Success**
+- Users want to select a category and see the related products. Then users also want to see the products' brand names by selecting. After selecting a product category, the user wants to see the products that the user wants to see.  
+- Users want to see all the prices of the products. Users want to see the offer price also. And also users want to see the maximum price and minimum price of the selected category of the product. All the related products' prices will be displayed in a list with pictures so users can identify their desired product.
 
-### Failure
-1. If there is no product that the user wants, then a message will be shown: "Results not found". If keywords are wrongly typed, the same message will display, and then the system will show the complete product list.  
-2. If no offer exists, the user will see the message that there are no offers or discounts. Also, when a user wants to pay for the selected product online but is not logged in, the system will redirect to the registration or login page.
+**Failure**
+- If there is no product that the user wants, then a message will be shown: "Results not found". If keywords are wrongly typed, the same message will display, and then the system will show the complete product list.  
+- If no offer exists, the user will see the message that there are no offers or discounts. Also, when a user wants to pay for the selected product online but is not logged in, the system will redirect to the registration or login page.
 
 ## 3.1.5 Add to Cart
 As a registered user, I want to add selected computer hardware components to my cart so that I can review and purchase them later at my convenience.
 
-### Success  
+**Success**  
 - When the user clicks "Add to Cart" on any product, it is successfully added to the user's cart.  
 - A confirmation message like "Product added to cart" is displayed.  
 - The cart icon updates to show the total number of items added.  
 - The user can view, update quantities, or remove products from the cart at any time before checkout.  
 
-### Failure 
+**Failure**
 - If the user is not logged in, the system redirects them to the login page with a prompt to log in first.  
 - If the product is out of stock, the system shows a "Product not available" message, and it cannot be added to the cart.  
 
@@ -229,13 +229,13 @@ As a registered user, I want to add selected computer hardware components to my 
 ## 3.1.6 Buy Now  
 As a registered user, I want to use the "Buy Now" option to directly purchase a product without adding it to the cart so that I can quickly complete the checkout process.
 
-### Success  
+**Success**  
 - When the user clicks "Buy Now" on a product, they are taken directly to the checkout page for that specific product.  
 - The checkout process allows the user to confirm shipping details and payment method.  
 - After successful payment, an order confirmation page is displayed.  
 - The user receives a confirmation email with the order details.  
 
-### Failure 
+**Failure**
 - If the user is not logged in, the system redirects them to the login page with a message prompting login to proceed with purchase.  
 - If the product is out of stock, the system displays "Product not available" and disables the "Buy Now" button.  
 
@@ -248,7 +248,7 @@ As an admin, I want to add new products according to category, including image o
 - New product will be added into database.  
 - Admin will be redirected to the add product page.  
 
-### Failure:  
+**Failure**  
 - Error message “Something went wrong, try again” will be shown.  
 
 
@@ -256,12 +256,12 @@ As an admin, I want to add new products according to category, including image o
 
 As an admin, I want to update existing products. All field of the product should be upgradeable, each field should show previously stored data before updating.
 
-### Success:  
+**Success**:  
 - Admin will be shown an alert of “product updated successfully”.  
 - Product will be updated into database.  
 - Admin will be redirected to the previous page.  
 
-### Failure:  
+**Failure**  
 - Error message “Something went wrong, try again” will be shown.  
 
 
@@ -269,11 +269,11 @@ As an admin, I want to update existing products. All field of the product should
 
 As an admin, I want to delete previously added products as required. A confirmation message should be shown before deleting.
 
-### Success:  
+**Success**:  
 - Admin will be shown an alert of “product was removed”.  
 - Product will be deleted from database.  
 
-### Failure:  
+**Failure**  
 - Error message “Something went wrong, try again” will be shown.  
 
 
