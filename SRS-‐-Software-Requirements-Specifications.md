@@ -88,9 +88,37 @@ Website staff responsible for managing content, inventory, and user interactions
 - Search functionality with filters (e.g., price range, component type, brand) to locate specific products quickly.  
 - Responsive design for seamless access on desktop, tablet, and mobile devices.
 
+
+
+# 3 Requirements 
 ## 3.1 Functional Requirements 
 
-## Add New Product  
+## 3.1.1 Searching Product
+
+The user wants to search for items that the user needs. There are some categories of the products users can directly purchase. Using keywords of the products, the user can search for a product. The keyword is about names of the product or description of the product. The keywords that the user searched for previously should be saved in the history. Searching for word suggestions should be visible when the user wants to search. After writing some of the keywords, all the related products should be shown. The system shall provide auto-suggestions based on popular search queries.
+
+### Success
+1. Users want to search for products by using keywords. When a user types some of the letters of related products, the user wants to see the list of related products. And suggestions will be visible.  
+2. Users want to be able to see auto-suggestions and also show the previously searched products. When users type some of the letters, then there will be product suggestions. Based on these product suggestions, users can select their desired products.
+
+### Failure
+1. If the product does not match the keywords, the system shows "Invalid credentials" or "Data does not match", and also shows alternative keywords. Users want to see all the products when they enter any wrong keyword.  
+2. If the product is not available or the user enters an entirely wrong keyword, the user will see a "No results found" message. If the connection is lost, the user will get a message that the connection is lost.
+
+
+## 3.1.2 Filtering Product
+
+As a user, after searching for a product, the user wants to see the related products. After selecting this product, users want to see the category of this product, stock of the product, brand of the product, price of the product, "Add to cart" will be visible, quantity will be visible, and ratings of this product will be visible.
+
+### Success
+1. Users want to select a category and see the related products. Then users also want to see the products' brand names by selecting. After selecting a product category, the user wants to see the products that the user wants to see.  
+2. Users want to see all the prices of the products. Users want to see the offer price also. And also users want to see the maximum price and minimum price of the selected category of the product. All the related products' prices will be displayed in a list with pictures so users can identify their desired product.
+
+### Failure
+1. If there is no product that the user wants, then a message will be shown: "Results not found". If keywords are wrongly typed, the same message will display, and then the system will show the complete product list.  
+2. If no offer exists, the user will see the message that there are no offers or discounts. Also, when a user wants to pay for the selected product online but is not logged in, the system will redirect to the registration or login page.
+
+## 3.1.3 Add New Product  
 As an admin, I want to add new products according to category, including image of the product, product description, specification, price, warranty etc.
 
 ### Success:  
@@ -102,7 +130,7 @@ As an admin, I want to add new products according to category, including image o
 - Error message “Something went wrong, try again” will be shown.  
 
 
-## Update Existing Product  
+## 3.1.4 Update Existing Product  
 
 As an admin, I want to update existing products. All field of the product should be upgradeable, each field should show previously stored data before updating.
 
@@ -115,7 +143,7 @@ As an admin, I want to update existing products. All field of the product should
 - Error message “Something went wrong, try again” will be shown.  
 
 
-## Delete Existing Product  
+## 3.1.5 Delete Existing Product  
 
 As an admin, I want to delete previously added products as required. A confirmation message should be shown before deleting.
 
@@ -142,7 +170,7 @@ As an admin, I want to delete previously added products as required. A confirmat
 ### 3.2.3 Security Requirements  
 
 - **User Authentication**: Secure authentication is required to protect user accounts.  
-<!-- - **Data Encryption**: All sensitive data (e.g., personal and financial) must be encrypted both during transmission and in storage. -->
+- **Data Encryption**: All sensitive data (e.g., personal and financial) must be encrypted both during transmission and in storage.
 
 ### 3.2.4 Software Quality Attributes  
 
