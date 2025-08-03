@@ -58,7 +58,7 @@ npm install -g swagger-ui-express swagger-jsdoc
 
 **Install for a single project**:
 ```bash
-npm install swagger-ui-express swagger-jsdoc
+npm install swagger-ui-express swagger-jsdoc swagger-autogen
 ```
 
 ### Usage
@@ -69,42 +69,46 @@ npm install swagger-ui-express swagger-jsdoc
 To document your Express.js API, configure Swagger in your project. Start by creating a Swagger configuration file (e.g., `swagger.js`):
 
 ```javascript
-const swaggerJSDoc = require('swagger-jsdoc');
-const swaggerUi = require('swagger-ui-express');
+const swaggerAutogen = require("swagger-autogen")();
+const app = require("./app");
 
-const options = {
-  definition: {
-    openapi: '3.0.0',
-    info: {
-      title: 'Express API',
-      version: '1.0.0',
-      description: 'API documentation for your Express.js backend',
-    },
-    servers: [{ url: 'http://localhost:3000' }],
+const swaggerOptions = {
+  info: {
+    title: "API Documentation",
+    version: "1.0.0",
+    description: "API documentation CSE327 Next Gen Gadgets",
   },
-  apis: ['./routes/*.js'], // Path to files with JSDoc comments
+  host: "localhost:8000/api/v1",
+  schemes: ["http"],
+  servers: [
+    {
+      url: "http://localhost:8000/api/v1",
+    },
+  ],
 };
 
-const swaggerSpec = swaggerJSDoc(options);
+const outputFile = "./swagger/swagger_docs.json";
+const endpointsFiles = ["./routes/**/*.js"];
 
-module.exports = (app) => {
-  app.use('/api-docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
-};
+swaggerAutogen(outputFile, endpointsFiles, swaggerOptions).then(() => {
+  require("./server");
+});
 ```
 
 Integrate with your Express app (`app.js`):
 
 ```javascript
 const express = require('express');
+const { swaggerUi } = require("./config/swagger.config.js");
+const swaggerOutput = require("./swagger/swagger_docs.json");
 const app = express();
-const setupSwagger = require('./swagger');
 
-setupSwagger(app);
+app.use("/docs", swaggerUi.serve, swaggerUi.setup(swaggerOutput));
 
-app.listen(3000, () => console.log('Server running on port 3000'));
+app.listen(3002, () => console.log(`Server running on: http://localhost:${envConfig.PORT}`));
 ```
 
-Add JSDoc comments above your routes to document endpoints (as shown in the Basic Syntax section). Access the documentation at `http://localhost:3000/api-docs`.
+Add JSDoc comments above your routes to document endpoints (as shown in the Basic Syntax section). Access the documentation at `http://localhost:3002/docs`.
 
 The more detailed your OpenAPI annotations or YAML/JSON specifications, the richer the generated documentation. However, balance detail with maintainability to avoid overwhelming your codebase.
 
