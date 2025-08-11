@@ -38,14 +38,14 @@ or
 
 ```javascript
 /**
- * @route POST /auth/register
- * @group Auth - Operations about Auth
- * @param {string} name.body.required - User's name
- * @param {string} email.body.required - User's email
- * @param {string} password.body.required - User's password
- * @returns {object} 201 - success response
- * @returns {Error} 400 - User already exists
+ * Calculate total price including tax.
+ * @param {number} base - Base price
+ * @param {number} taxRate - Tax rate
+ * @returns {number} Total price
  */
+function calculateTotal(base, taxRate) {
+  return base + base * taxRate;
+}
 ```
 
 ### Tags and Types
