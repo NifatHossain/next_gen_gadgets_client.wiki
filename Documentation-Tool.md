@@ -34,6 +34,20 @@ Swagger uses the OpenAPI Specification (OAS) format, which can be written in YAM
  */
 ```
 
+or 
+
+```javascript
+/**
+ * @route POST /auth/register
+ * @group Auth - Operations about Auth
+ * @param {string} name.body.required - User's name
+ * @param {string} email.body.required - User's email
+ * @param {string} password.body.required - User's password
+ * @returns {object} 201 - success response
+ * @returns {Error} 400 - User already exists
+ */
+```
+
 ### Tags and Types
 
 Swagger supports a variety of OpenAPI tags to document APIs comprehensively. Common tags include:
