@@ -262,7 +262,7 @@ function UserCard({ userName, profileImageUrl }) {
 ---
 
 ## 5. Docstrings / JSDoc Comments
-Use [JSDoc](https://jsdoc.app/) for documenting:
+Use [swagger-jsdoc](https://swagger.io/docs/) for documenting:
 ```js
 /**
  * Calculate total price including tax.
