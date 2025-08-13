@@ -261,7 +261,7 @@ function UserCard({ userName, profileImageUrl }) {
 
 ---
 
-## 5. Docstrings / JSDoc Comments
+## 5. Docstrings / swagger-jsdoc Comments
 Use [swagger-jsdoc](https://swagger.io/docs/) for documenting:
 ```js
 /**
